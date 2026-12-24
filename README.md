@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="EngineGame - Retro Gaming app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="EngineGame - Retro Gaming app icon" />
 </p>
 
 <h1 align="center">EngineGame - Retro Gaming</h1>
@@ -14,20 +14,19 @@
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="EngineGame - Retro Gaming banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="EngineGame - Retro Gaming screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="EngineGame - Retro Gaming screenshot 2" />
+  <img src="assets/screenshot-1.webp" width="230" alt="EngineGame - Retro Gaming screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="EngineGame - Retro Gaming screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="EngineGame - Retro Gaming screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="EngineGame - Retro Gaming screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="EngineGame - Retro Gaming screenshot 4" />
 </p>
 
 ## Features
 
-- ## Rediscover Classic 16-Bit Optical Arcade Gaming Step into a comprehensive digital vault built for fans of classic 16-bit optical disc titles and retro arcade experiences.
-- EngineGame provides a smooth, responsive, and organized platform designed to bring high-fidelity gaming collections directly to modern mobile displays.
-- Whether you enjoy fast-paced aerial shooters, precise fighting arenas, or sprawling action platformers, EngineGame delivers a unified home for classic gaming history.
-- **### Main Features * **Expanded Game Hub**:** Browse a versatile directory of classic optical media titles directly from a clean, single-app container.
-- *** **Optimized Input Response**:** Built with low-latency touch controls and responsive direction-pad mapping for precise arcade execution.
-- *** **Save State Integration**:** Pause your session at any time and resume your game progress instantly without losing track of your high scores.
+- **Main Features  Expanded Game Hub:** Browse a versatile directory of classic optical media titles directly from a clean, single-app container.
+- **Optimized Input Response:** Built with low-latency touch controls and responsive direction-pad mapping for precise arcade execution.
+- **Save State Integration:** Pause your session at any time and resume your game progress instantly without losing track of your high scores.
+- **Storage-Friendly Container:** Designed with efficient asset management to maintain a lightweight footprint on your local device storage.
+- **Custom Display Modes:** Switch between classic aspect ratios and enhanced crisp visual filters tailored for high-density modern screens.
 
 ## How to install
 
